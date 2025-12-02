@@ -1,6 +1,6 @@
 # GitHub Repository Recovery Scripts
 
-Scripts to recover GitHub repositories affected by the Sha1-Hulud supply chain attack (via `browserbasehq/stagehand@3.0.4`).
+Scripts to recover GitHub repositories affected by the Sha1-Hulud supply chain attack.
 
 ## Background
 
